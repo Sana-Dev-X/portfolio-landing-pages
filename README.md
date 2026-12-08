@@ -2,6 +2,10 @@
 
 Três projetos front-end conceituais criados para demonstrar direção visual, responsividade e interações em landing pages de pequenos negócios.
 
+**[Abrir a vitrine publicada](https://sana-dev-x.github.io/portfolio-landing-pages/)**
+
+Links diretos: [FIO Barbearia](https://sana-dev-x.github.io/portfolio-landing-pages/#/barbearia) · [Mesa 12](https://sana-dev-x.github.io/portfolio-landing-pages/#/restaurante) · [PICO Sorveteria](https://sana-dev-x.github.io/portfolio-landing-pages/#/sorveteria)
+
 ## Demonstrações
 
 | Projeto | Rota | Destaques |
