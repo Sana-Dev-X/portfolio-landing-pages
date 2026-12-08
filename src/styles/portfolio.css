@@ -1,0 +1,451 @@
+.portfolio-page {
+  --portfolio-bg: oklch(0.965 0.012 90);
+  --portfolio-ink: oklch(0.22 0.025 250);
+  --portfolio-muted: oklch(0.43 0.025 250);
+  --portfolio-accent: oklch(0.52 0.11 165);
+  min-height: 100dvh;
+  color: var(--portfolio-ink);
+  background: var(--portfolio-bg);
+}
+
+.portfolio-header {
+  width: min(1400px, 100%);
+  min-height: 88px;
+  margin: 0 auto;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 1px solid oklch(0.82 0.015 90);
+}
+
+.portfolio-brand {
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  font-family: 'Sora', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+.portfolio-brand span {
+  color: var(--portfolio-accent);
+}
+
+.portfolio-nav {
+  display: none;
+  gap: 28px;
+}
+
+.portfolio-nav a,
+.portfolio-footer a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.portfolio-nav a:hover,
+.portfolio-footer a:hover {
+  color: var(--portfolio-accent);
+}
+
+.portfolio-count {
+  padding: 7px 12px;
+  border: 1px solid oklch(0.75 0.02 90);
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.portfolio-hero {
+  width: min(1400px, 100%);
+  margin: 0 auto;
+  padding: 64px 20px 80px;
+  display: grid;
+  gap: 56px;
+  align-items: center;
+}
+
+.portfolio-kicker,
+.section-heading > p,
+.process-heading > p {
+  margin: 0 0 20px;
+  color: var(--portfolio-accent);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+}
+
+.portfolio-hero h1 {
+  max-width: 760px;
+  margin: 0;
+  font-family: 'Sora', sans-serif;
+  font-size: clamp(2.65rem, 8vw, 5.8rem);
+  line-height: 1.02;
+  letter-spacing: -0.065em;
+}
+
+.portfolio-hero h1 em {
+  color: var(--portfolio-accent);
+  font-style: normal;
+}
+
+.portfolio-intro {
+  max-width: 620px;
+  margin: 28px 0 32px;
+  color: var(--portfolio-muted);
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+
+.portfolio-cta {
+  min-height: 52px;
+  padding: 14px 22px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: oklch(0.97 0.01 95);
+  background: var(--portfolio-ink);
+  border-radius: 999px;
+  font-weight: 700;
+  transition: transform 180ms ease-out, background 180ms ease-out;
+}
+
+.portfolio-cta:hover {
+  background: var(--portfolio-accent);
+  transform: translateY(-2px);
+}
+
+.portfolio-visual {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.mini-project {
+  min-width: 0;
+  padding: 6px;
+  display: grid;
+  gap: 8px;
+  background: oklch(0.99 0.005 90);
+  border: 1px solid oklch(0.84 0.015 90);
+  border-radius: 10px;
+  box-shadow: 0 18px 40px oklch(0.24 0.025 250 / 0.1);
+  font-size: 0.7rem;
+  font-weight: 700;
+  transition: transform 220ms ease-out;
+}
+
+.mini-project img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.mini-project span {
+  padding: 0 3px 4px;
+  overflow-wrap: anywhere;
+}
+
+.mini-project:hover {
+  transform: translateY(-5px);
+}
+
+.portfolio-projects {
+  padding: 72px 20px 88px;
+  color: oklch(0.96 0.01 95);
+  background: var(--portfolio-ink);
+}
+
+.section-heading,
+.project-grid,
+.portfolio-process,
+.portfolio-footer {
+  width: min(1320px, 100%);
+  margin-inline: auto;
+}
+
+.section-heading {
+  margin-bottom: 40px;
+}
+
+.section-heading h2,
+.process-heading h2 {
+  max-width: 760px;
+  margin: 0;
+  font-family: 'Sora', sans-serif;
+  font-size: clamp(2rem, 5vw, 3.6rem);
+  line-height: 1.12;
+  letter-spacing: -0.045em;
+}
+
+.project-grid {
+  display: grid;
+  gap: 24px;
+}
+
+.project-card {
+  overflow: hidden;
+  color: var(--card-ink);
+  background: var(--card-bg);
+  border-radius: 16px;
+  transition: transform 220ms ease-out;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+}
+
+.project-card > a {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-barber {
+  --card-bg: oklch(0.27 0.035 155);
+  --card-ink: oklch(0.95 0.015 85);
+  --card-muted: oklch(0.78 0.02 95);
+  --card-accent: oklch(0.72 0.12 55);
+}
+
+.project-restaurant {
+  --card-bg: oklch(0.92 0.025 90);
+  --card-ink: oklch(0.3 0.05 55);
+  --card-muted: oklch(0.43 0.04 60);
+  --card-accent: oklch(0.48 0.16 30);
+}
+
+.project-icecream {
+  --card-bg: oklch(0.9 0.06 175);
+  --card-ink: oklch(0.29 0.06 325);
+  --card-muted: oklch(0.4 0.05 325);
+  --card-accent: oklch(0.55 0.17 20);
+}
+
+.project-image-wrap {
+  position: relative;
+  overflow: hidden;
+}
+
+.project-image-wrap img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 250ms ease-out;
+}
+
+.project-card:hover img {
+  transform: scale(1.025);
+}
+
+.project-open {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  color: var(--card-ink);
+  background: var(--card-bg);
+  border-radius: 50%;
+}
+
+.project-copy {
+  padding: 24px;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.project-copy > p {
+  margin: 0 0 8px;
+  color: var(--card-accent);
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+
+.project-copy h3 {
+  margin: 0 0 12px;
+  font-family: 'Sora', sans-serif;
+  font-size: 1.65rem;
+  letter-spacing: -0.04em;
+}
+
+.project-copy > span {
+  color: var(--card-muted);
+  line-height: 1.65;
+}
+
+.project-copy ul {
+  margin: 24px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+}
+
+.project-copy li {
+  padding: 5px 10px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: 0.72rem;
+}
+
+.portfolio-process {
+  padding: 80px 20px;
+}
+
+.process-heading {
+  margin-bottom: 48px;
+}
+
+.process-grid {
+  display: grid;
+  gap: 32px;
+}
+
+.process-grid article {
+  padding-top: 24px;
+  border-top: 2px solid var(--portfolio-ink);
+}
+
+.process-grid svg {
+  width: 30px;
+  height: 30px;
+  margin-bottom: 24px;
+  color: var(--portfolio-accent);
+}
+
+.process-grid h3 {
+  margin: 0 0 12px;
+  font-family: 'Sora', sans-serif;
+  font-size: 1.2rem;
+}
+
+.process-grid p {
+  margin: 0;
+  color: var(--portfolio-muted);
+  line-height: 1.7;
+}
+
+.portfolio-footer {
+  padding: 32px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  border-top: 1px solid oklch(0.82 0.015 90);
+}
+
+.portfolio-footer p {
+  max-width: 720px;
+  margin: 0;
+  color: var(--portfolio-muted);
+  line-height: 1.6;
+}
+
+@media (min-width: 700px) {
+  .portfolio-nav {
+    display: flex;
+  }
+
+  .portfolio-header,
+  .portfolio-hero {
+    padding-inline: 40px;
+  }
+
+  .portfolio-hero h1 {
+    font-size: clamp(3.8rem, 8vw, 6.4rem);
+  }
+
+  .mini-project img {
+    height: 220px;
+  }
+
+  .project-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .process-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .portfolio-footer {
+    padding-inline: 40px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+@media (min-width: 1050px) {
+  .portfolio-hero {
+    min-height: 720px;
+    grid-template-columns: minmax(0, 1.12fr) minmax(420px, 0.88fr);
+    gap: 32px;
+  }
+
+  .portfolio-visual {
+    position: relative;
+    display: block;
+    height: 540px;
+  }
+
+  .mini-project {
+    position: absolute;
+    width: 245px;
+    padding: 10px;
+    font-size: 0.85rem;
+  }
+
+  .mini-project img {
+    height: 270px;
+  }
+
+  .mini-project-1 {
+    top: 12px;
+    left: 0;
+    transform: rotate(-5deg);
+  }
+
+  .mini-project-2 {
+    top: 160px;
+    right: 0;
+    transform: rotate(4deg);
+  }
+
+  .mini-project-3 {
+    bottom: 0;
+    left: 60px;
+    transform: rotate(-1deg);
+  }
+
+  .mini-project-1:hover,
+  .mini-project-2:hover,
+  .mini-project-3:hover {
+    transform: translateY(-7px) rotate(0);
+  }
+
+  .portfolio-projects {
+    padding-inline: 40px;
+  }
+
+  .project-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .portfolio-process {
+    padding-inline: 40px;
+  }
+}
